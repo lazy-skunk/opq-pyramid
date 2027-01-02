@@ -1,7 +1,0 @@
-{
-  "$schema": "./node_modules/wrangler/config-schema.json",
-  // Top-level configuration
-  "name": "opq-pyramid",
-  "compatibility_date": "2026-11-10",
-  "previews": {},
-}
